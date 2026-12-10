@@ -1,0 +1,14 @@
+name: intel-cpu
+summary: Intel CPU acceleration with OpenVINO
+description: Runs SmolLM2 on Intel CPUs with OpenVINO Model Server.
+vendor: Canonical Ltd
+devices:
+  allof:
+    - type: cpu
+      architecture: amd64
+      manufacturer-id: GenuineIntel
+runtime: openvino-model-server
+model:
+  default: 360m-int8-ov
+  options:
+    - 360m-int8-ov

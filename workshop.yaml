@@ -5,8 +5,7 @@ sdks:
   - name: vscode-remote
   - name: opencode
     channel: latest/stable
-  - name: inference-snap-maker
-    channel: latest/edge #TODO: Switch to stable once the SDK is released 
+  - name: try-inference-snap-maker
 
 actions:
   opencode: opencode "$@"
